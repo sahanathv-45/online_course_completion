@@ -1,0 +1,21 @@
+# virtualenv / bytecode / OS junk
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+
+# environment / editor
+.env
+.vscode/
+
+# models & data (keep folder with .gitkeep)
+models/
+!models/.gitkeep
+data/
+!data/.gitkeep
+
+# caches
+*.cache
+.ipynb_checkpoints/

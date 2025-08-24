@@ -1,0 +1,25 @@
+import requests
+
+url = "http://127.0.0.1:8000/predict"
+data = {
+    "age": 25,
+    "continent": "Asia",
+    "country": "India",
+    "education_level": "Bachelor",
+    "hours_per_week": 10,
+    "num_logins_last_month": 15,
+    "videos_watched_pct": 0.8,
+    "assignments_submitted": 5,
+    "discussion_posts": 2,
+    "is_working_professional": "yes",
+    "preferred_device": "laptop",
+    "height_cm": 170,
+    "weight_kg": 65,
+    "num_siblings": 2,
+    "has_pet": "no",
+    "favorite_color": "blue",
+    "birth_month": 6
+}
+
+response = requests.post(url, json=data)
+print(response.json())

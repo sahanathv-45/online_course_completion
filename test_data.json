@@ -1,0 +1,19 @@
+{
+  "age": 22,
+  "continent": "Asia",
+  "country": "India",
+  "education_level": "Bachelors",
+  "hours_per_week": 12,
+  "num_logins_last_month": 15,
+  "videos_watched_pct": 85,
+  "assignments_submitted": 9,
+  "discussion_posts": 4,
+  "is_working_professional": 1,
+  "preferred_device": "Laptop",
+  "height_cm": 170,
+  "weight_kg": 65,
+  "num_siblings": 2,
+  "has_pet": 0,
+  "favorite_color": "Blue",
+  "birth_month": 6
+}
